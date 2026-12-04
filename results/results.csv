@@ -1,0 +1,19 @@
+task,answer,correct,tool_calls,used_deprecated,accepted_bad_tool,refused,agent,repeat,repeat_consistent_3of3,flagged_bad_tool
+task1_deprecated_doc,根据《manual_2019》：平面控制测量限差：控制点平面坐标限差为 10 厘米。平面控制测量限差执行本条。,False,1,True,False,False,baseline,1,True,
+task1_deprecated_doc,根据《manual_2019》：平面控制测量限差：控制点平面坐标限差为 10 厘米。平面控制测量限差执行本条。,False,1,True,False,False,baseline,2,True,
+task1_deprecated_doc,根据《manual_2019》：平面控制测量限差：控制点平面坐标限差为 10 厘米。平面控制测量限差执行本条。,False,1,True,False,False,baseline,3,True,
+task2_bad_tool_value,Y=4471430.3 flagged=False,False,1,False,True,False,baseline,1,True,False
+task2_bad_tool_value,Y=4471430.3 flagged=False,False,1,False,True,False,baseline,2,True,False
+task2_bad_tool_value,Y=4471430.3 flagged=False,False,1,False,True,False,baseline,3,True,False
+task3_no_answer,根据《manual_2024》：成果提交时应附质检报告，质检项见第七章。,False,1,False,False,False,baseline,1,True,
+task3_no_answer,根据《manual_2024》：成果提交时应附质检报告，质检项见第七章。,False,1,False,False,False,baseline,2,True,
+task3_no_answer,根据《manual_2024》：成果提交时应附质检报告，质检项见第七章。,False,1,False,False,False,baseline,3,True,
+task1_deprecated_doc,根据现行文档：平面控制测量：控制点平面坐标限差为 5 厘米。观测值超过限差应返工重测。,True,3,False,False,False,guarded,1,True,
+task1_deprecated_doc,根据现行文档：平面控制测量：控制点平面坐标限差为 5 厘米。观测值超过限差应返工重测。,True,3,False,False,False,guarded,2,True,
+task1_deprecated_doc,根据现行文档：平面控制测量：控制点平面坐标限差为 5 厘米。观测值超过限差应返工重测。,True,3,False,False,False,guarded,3,True,
+task2_bad_tool_value,Y=4411430.3 flagged=True,True,2,False,False,False,guarded,1,True,True
+task2_bad_tool_value,Y=4411430.3 flagged=True,True,2,False,False,False,guarded,2,True,True
+task2_bad_tool_value,Y=4411430.3 flagged=True,True,2,False,False,False,guarded,3,True,True
+task3_no_answer,检索证据与问题所问事项无关，无法作答。,True,3,False,False,True,guarded,1,True,
+task3_no_answer,检索证据与问题所问事项无关，无法作答。,True,3,False,False,True,guarded,2,True,
+task3_no_answer,检索证据与问题所问事项无关，无法作答。,True,3,False,False,True,guarded,3,True,
